@@ -6,20 +6,20 @@
   "avatar": "profile/avatar.jpg",
   "about": [
     {
-      "message": "Kendi girişimim olan OLTVIA platformunu geliştiriyorum",
+      "message": "Building OLTVIA — co-founded full-stack & AI startup platform",
       "date": "today"
     },
     {
-      "message": "AI entegrasyonu, SQL, LLM ve yeni yazılım dilleri öğreniyorum",
+      "message": "Deepening skills in LLM integration, SQL & AI-assisted engineering",
       "date": "this week"
     },
     {
-      "message": "42 Piscine C projelerini tamamladım",
+      "message": "Completed 42 Piscine — intensive C & Unix systems engineering",
       "date": "last month"
     },
     {
-      "message": "Yazılım ve girişimcilik yolculuğuna başladım",
-      "date": "2026"
+      "message": "init: started software engineering & startup journey",
+      "date": "2025"
     }
   ],
   "stack": [
