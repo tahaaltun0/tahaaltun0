@@ -474,7 +474,7 @@ async function renderHeader(config, palette, mode, avatarData) {
       const bgLevel = rand() < 0.58 ? 0 : rand() < 0.85 ? 1 : 2;
       const bgFill = palette.squares[bgLevel];
       const activeFill = mode === "dark" ? palette.squares[4] : palette.squares[3];
-      const sweepFill = mode === "dark" ? "#FFE0E1" : palette.squares[4];
+      const sweepFill = mode === "dark" ? palette.text : palette.squares[4];
 
       if (isName) {
         const delay = (0.35 + c * 0.045 + r * 0.015).toFixed(2);
@@ -971,7 +971,7 @@ async function renderStreak(data, palette, mode) {
       if (inLongest) {
         const hlDelay = (1.8 + streakStep * 0.11).toFixed(2);
         streakStep += 1;
-        const glowColor = mode === "dark" ? "#FF5A5E" : "#E1141A";
+        const glowColor = mode === "dark" ? palette.squares[4] : palette.squares[3];
         squaresMarkup.push(
           `<rect class="cal" x="${x}" y="${y}" width="${sq}" height="${sq}" rx="3" fill="${palette.squares[Math.max(1, lvl)]}" style="animation-delay:${baseDelay}s"/>`,
           `<rect class="stk" x="${x}" y="${y}" width="${sq}" height="${sq}" rx="3" fill="${glowColor}" stroke="${palette.text}" stroke-width="1" style="animation-delay:${hlDelay}s"/>`
