@@ -1,0 +1,114 @@
+{
+  "username": "tahaaltun0",
+  "name": "TAHA",
+  "role": "Junior Software Developer",
+  "location": "Istanbul, Turkey",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "Kendi girişimim olan OLTVIA platformunu geliştiriyorum",
+      "date": "today"
+    },
+    {
+      "message": "AI entegrasyonu, SQL, LLM ve yeni yazılım dilleri öğreniyorum",
+      "date": "this week"
+    },
+    {
+      "message": "42 Piscine C projelerini tamamladım",
+      "date": "last month"
+    },
+    {
+      "message": "Yazılım ve girişimcilik yolculuğuna başladım",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    { "name": "C", "icon": "c" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "SQL", "icon": "custom:sql" },
+    { "name": "LLM", "icon": "custom:llm" },
+    { "name": "AI Dev", "icon": "custom:ai" },
+    { "name": "VS Code", "icon": "custom:vscode" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Terminal", "icon": "gnubash" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Ubuntu", "icon": "ubuntu" },
+    { "name": "macOS", "icon": "apple" },
+    { "name": "Windows", "icon": "custom:windows" }
+  ],
+  "projects": [
+    {
+      "name": "42-Piscine",
+      "url": "https://github.com/tahaaltun0/42-Piscine",
+      "description": "Intensive C programming & Unix shell exercises from 42 Piscine.",
+      "language": "C",
+      "tags": ["C", "Unix", "Algorithms"]
+    },
+    {
+      "name": "OLTVIA",
+      "url": "https://github.com/tahaaltun0",
+      "description": "Co-founded startup platform built with Next.js, FastAPI & AI workflows.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "FastAPI", "Startup"]
+    },
+    {
+      "name": "tahaaltun0",
+      "url": "https://github.com/tahaaltun0/tahaaltun0",
+      "description": "Animated SVG GitHub profile README made of contribution squares.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "SVG", "Actions"]
+    },
+    {
+      "name": "AI-Workflows",
+      "url": "https://github.com/tahaaltun0",
+      "description": "LLM integrations, SQL tools, and AI-assisted development workflows.",
+      "language": "Python",
+      "tags": ["Python", "LLM", "SQL"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@tahaaltun0",
+      "url": "https://www.instagram.com/tahaaltun0",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@tahaaltun0",
+      "url": "https://github.com/tahaaltun0",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "taha-altun",
+      "url": "https://www.linkedin.com/in/taha-altun-1008a5214",
+      "icon": "custom:linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "taha@example.com",
+      "url": "mailto:taha@example.com",
+      "icon": "custom:mail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
