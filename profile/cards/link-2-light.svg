@@ -37,12 +37,12 @@
       }
     }
   </style>
-  <rect x="0.75" y="0.75" width="298.5" height="102.5" rx="14" fill="#F2FBF4" stroke="#CFE8D5" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="298.5" height="102.5" rx="14" fill="#F2F7FD" stroke="#CFE0F5" stroke-width="1.5"/>
   
-    <rect x="20" y="24" width="56" height="56" rx="12" fill="#E1F0E5" stroke="#CFE8D5" stroke-width="1"/>
-    <g transform="translate(34, 38)"><svg viewBox="0 0 24 24" width="28" height="28" fill="#26A641"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4v13h-4V8zm7.5 0h3.8v1.8h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-6.3c0-1.5-.03-3.44-2.1-3.44-2.1 0-2.42 1.64-2.42 3.33V21h-4V8z"/></svg></g>
-    <text x="90" y="48" class="mono" font-size="16" font-weight="700" fill="#0B1F11">LinkedIn</text>
-    <text x="90" y="70" class="mono" font-size="12" font-weight="400" fill="#4E6E58">taha-altun</text>
-    <rect class="ldot" x="242" y="20" width="10" height="10" rx="2.5" fill="#9BE9A8" style="animation-delay:0.44s"/><rect class="ldot" x="256" y="20" width="10" height="10" rx="2.5" fill="#40C463" style="animation-delay:0.54s"/><rect class="ldot" x="270" y="20" width="10" height="10" rx="2.5" fill="#26A641" style="animation-delay:0.64s"/>
+    <rect x="20" y="24" width="56" height="56" rx="12" fill="#E0ECFA" stroke="#CFE0F5" stroke-width="1"/>
+    <g transform="translate(34, 38)"><svg viewBox="0 0 24 24" width="28" height="28" fill="#1D6FE8"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4v13h-4V8zm7.5 0h3.8v1.8h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-6.3c0-1.5-.03-3.44-2.1-3.44-2.1 0-2.42 1.64-2.42 3.33V21h-4V8z"/></svg></g>
+    <text x="90" y="48" class="mono" font-size="16" font-weight="700" fill="#0B1626">LinkedIn</text>
+    <text x="90" y="70" class="mono" font-size="12" font-weight="400" fill="#4E6380">taha-altun</text>
+    <rect class="ldot" x="242" y="20" width="10" height="10" rx="2.5" fill="#9AC4F8" style="animation-delay:0.44s"/><rect class="ldot" x="256" y="20" width="10" height="10" rx="2.5" fill="#4D96F2" style="animation-delay:0.54s"/><rect class="ldot" x="270" y="20" width="10" height="10" rx="2.5" fill="#1D6FE8" style="animation-delay:0.64s"/>
   
 </svg>

@@ -35,11 +35,11 @@
       }
     }
   </style>
-  <rect x="0.75" y="0.75" width="1278.5" height="72.5" rx="14" fill="#0A130D" stroke="#1B3022" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="72.5" rx="14" fill="#090F1A" stroke="#1A2B45" stroke-width="1.5"/>
   
-    <rect x="40" y="31" width="12" height="12" rx="3" fill="#26A641"/>
-    <text x="64" y="42" class="mono" font-size="15" font-weight="700" letter-spacing="1.6" fill="#F0FBF3">PROJECTS</text>
-    <text x="170" y="42" class="mono" font-size="13" font-weight="400" fill="#8AA693">Selected work</text>
-    <rect class="hsq" x="1096" y="30" width="12" height="12" rx="3" fill="#0E4429" style="animation-delay:0.10s"/><rect class="hsq" x="1114" y="30" width="12" height="12" rx="3" fill="#006D32" style="animation-delay:0.20s"/><rect class="hsq" x="1132" y="30" width="12" height="12" rx="3" fill="#26A641" style="animation-delay:0.30s"/><rect class="hsq" x="1150" y="30" width="12" height="12" rx="3" fill="#39D353" style="animation-delay:0.40s"/><rect class="hsq" x="1168" y="30" width="12" height="12" rx="3" fill="#0E4429" style="animation-delay:0.50s"/><rect class="hsq" x="1186" y="30" width="12" height="12" rx="3" fill="#006D32" style="animation-delay:0.60s"/><rect class="hsq" x="1204" y="30" width="12" height="12" rx="3" fill="#26A641" style="animation-delay:0.70s"/><rect class="hsq" x="1222" y="30" width="12" height="12" rx="3" fill="#39D353" style="animation-delay:0.80s"/>
+    <rect x="40" y="31" width="12" height="12" rx="3" fill="#2F81F7"/>
+    <text x="64" y="42" class="mono" font-size="15" font-weight="700" letter-spacing="1.6" fill="#EFF6FF">PROJECTS</text>
+    <text x="170" y="42" class="mono" font-size="13" font-weight="400" fill="#8AA0BF">Selected work</text>
+    <rect class="hsq" x="1096" y="30" width="12" height="12" rx="3" fill="#163B70" style="animation-delay:0.10s"/><rect class="hsq" x="1114" y="30" width="12" height="12" rx="3" fill="#1E5BB8" style="animation-delay:0.20s"/><rect class="hsq" x="1132" y="30" width="12" height="12" rx="3" fill="#2F81F7" style="animation-delay:0.30s"/><rect class="hsq" x="1150" y="30" width="12" height="12" rx="3" fill="#58A6FF" style="animation-delay:0.40s"/><rect class="hsq" x="1168" y="30" width="12" height="12" rx="3" fill="#163B70" style="animation-delay:0.50s"/><rect class="hsq" x="1186" y="30" width="12" height="12" rx="3" fill="#1E5BB8" style="animation-delay:0.60s"/><rect class="hsq" x="1204" y="30" width="12" height="12" rx="3" fill="#2F81F7" style="animation-delay:0.70s"/><rect class="hsq" x="1222" y="30" width="12" height="12" rx="3" fill="#58A6FF" style="animation-delay:0.80s"/>
   
 </svg>

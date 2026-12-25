@@ -45,46 +45,46 @@
       }
     }
   </style>
-  <rect x="0.75" y="0.75" width="1278.5" height="344.5" rx="14" fill="#0A130D" stroke="#1B3022" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="344.5" rx="14" fill="#090F1A" stroke="#1A2B45" stroke-width="1.5"/>
   
     <g transform="translate(40, 34)">
-      <rect x="0" y="0" width="12" height="12" rx="3" fill="#26A641"/>
-      <text x="22" y="11" class="mono" font-size="13" font-weight="700" letter-spacing="1.4" fill="#8AA693">ABOUT</text>
-      <text x="1196" y="11" text-anchor="end" class="mono" font-size="13" font-weight="400" fill="#8AA693">$ git log --graph --oneline -n 4</text>
+      <rect x="0" y="0" width="12" height="12" rx="3" fill="#2F81F7"/>
+      <text x="22" y="11" class="mono" font-size="13" font-weight="700" letter-spacing="1.4" fill="#8AA0BF">ABOUT</text>
+      <text x="1196" y="11" text-anchor="end" class="mono" font-size="13" font-weight="400" fill="#8AA0BF">$ git log --graph --oneline -n 4</text>
     </g>
-    <line x1="40" y1="62" x2="1240" y2="62" stroke="#1B3022" stroke-width="1"/>
-    <line class="branch-line" x1="56" y1="98" x2="56" y2="260" stroke="#006D32" stroke-width="3" stroke-linecap="round"/>
+    <line x1="40" y1="62" x2="1240" y2="62" stroke="#1A2B45" stroke-width="1"/>
+    <line class="branch-line" x1="56" y1="98" x2="56" y2="260" stroke="#1E5BB8" stroke-width="3" stroke-linecap="round"/>
     
       <g class="commit-row" style="animation-delay:0.35s">
-        <rect x="49" y="89" width="14" height="14" rx="3.5" fill="#26A641" stroke="#0A130D" stroke-width="2.5"/>
-        <text x="86" y="101" class="mono" font-size="16" font-weight="700" fill="#26A641">c558956</text>
-        <text x="174" y="101" class="mono" font-size="15" font-weight="700" fill="#39D353">(HEAD -&gt; main)</text>
-        <text x="318" y="101" class="mono" font-size="16" font-weight="400" fill="#F0FBF3">Building OLTVIA — co-founded full-stack &amp; AI startup platform</text>
-        <text x="1236" y="101" text-anchor="end" class="mono" font-size="14" font-weight="400" fill="#8AA693">today</text>
+        <rect x="49" y="89" width="14" height="14" rx="3.5" fill="#2F81F7" stroke="#090F1A" stroke-width="2.5"/>
+        <text x="86" y="101" class="mono" font-size="16" font-weight="700" fill="#2F81F7">c558956</text>
+        <text x="174" y="101" class="mono" font-size="15" font-weight="700" fill="#58A6FF">(HEAD -&gt; main)</text>
+        <text x="318" y="101" class="mono" font-size="16" font-weight="400" fill="#EFF6FF">Building OLTVIA — co-founded full-stack &amp; AI startup platform</text>
+        <text x="1236" y="101" text-anchor="end" class="mono" font-size="14" font-weight="400" fill="#8AA0BF">today</text>
       </g>
     
       <g class="commit-row" style="animation-delay:0.77s">
-        <rect x="49" y="143" width="14" height="14" rx="3.5" fill="#006D32" stroke="#0A130D" stroke-width="2.5"/>
-        <text x="86" y="155" class="mono" font-size="16" font-weight="700" fill="#26A641">0b2949a</text>
+        <rect x="49" y="143" width="14" height="14" rx="3.5" fill="#1E5BB8" stroke="#090F1A" stroke-width="2.5"/>
+        <text x="86" y="155" class="mono" font-size="16" font-weight="700" fill="#2F81F7">0b2949a</text>
         
-        <text x="174" y="155" class="mono" font-size="16" font-weight="400" fill="#F0FBF3">Deepening skills in LLM integration, SQL &amp; AI-assisted engineering</text>
-        <text x="1236" y="155" text-anchor="end" class="mono" font-size="14" font-weight="400" fill="#8AA693">this week</text>
+        <text x="174" y="155" class="mono" font-size="16" font-weight="400" fill="#EFF6FF">Deepening skills in LLM integration, SQL &amp; AI-assisted engineering</text>
+        <text x="1236" y="155" text-anchor="end" class="mono" font-size="14" font-weight="400" fill="#8AA0BF">this week</text>
       </g>
     
       <g class="commit-row" style="animation-delay:1.19s">
-        <rect x="49" y="197" width="14" height="14" rx="3.5" fill="#006D32" stroke="#0A130D" stroke-width="2.5"/>
-        <text x="86" y="209" class="mono" font-size="16" font-weight="700" fill="#26A641">11c3317</text>
+        <rect x="49" y="197" width="14" height="14" rx="3.5" fill="#1E5BB8" stroke="#090F1A" stroke-width="2.5"/>
+        <text x="86" y="209" class="mono" font-size="16" font-weight="700" fill="#2F81F7">11c3317</text>
         
-        <text x="174" y="209" class="mono" font-size="16" font-weight="400" fill="#F0FBF3">Completed 42 Piscine — intensive C &amp; Unix systems engineering</text>
-        <text x="1236" y="209" text-anchor="end" class="mono" font-size="14" font-weight="400" fill="#8AA693">last month</text>
+        <text x="174" y="209" class="mono" font-size="16" font-weight="400" fill="#EFF6FF">Completed 42 Piscine — intensive C &amp; Unix systems engineering</text>
+        <text x="1236" y="209" text-anchor="end" class="mono" font-size="14" font-weight="400" fill="#8AA0BF">last month</text>
       </g>
     
       <g class="commit-row" style="animation-delay:1.61s">
-        <rect x="49" y="251" width="14" height="14" rx="3.5" fill="#006D32" stroke="#0A130D" stroke-width="2.5"/>
-        <text x="86" y="263" class="mono" font-size="16" font-weight="700" fill="#26A641">1f697c1</text>
+        <rect x="49" y="251" width="14" height="14" rx="3.5" fill="#1E5BB8" stroke="#090F1A" stroke-width="2.5"/>
+        <text x="86" y="263" class="mono" font-size="16" font-weight="700" fill="#2F81F7">1f697c1</text>
         
-        <text x="174" y="263" class="mono" font-size="16" font-weight="400" fill="#F0FBF3">init: started software engineering &amp; startup journey</text>
-        <text x="1236" y="263" text-anchor="end" class="mono" font-size="14" font-weight="400" fill="#8AA693">2025</text>
+        <text x="174" y="263" class="mono" font-size="16" font-weight="400" fill="#EFF6FF">init: started software engineering &amp; startup journey</text>
+        <text x="1236" y="263" text-anchor="end" class="mono" font-size="14" font-weight="400" fill="#8AA0BF">2025</text>
       </g>
     
   

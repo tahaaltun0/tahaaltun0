@@ -37,12 +37,12 @@
       }
     }
   </style>
-  <rect x="0.75" y="0.75" width="298.5" height="102.5" rx="14" fill="#F2FBF4" stroke="#CFE8D5" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="298.5" height="102.5" rx="14" fill="#F2F7FD" stroke="#CFE0F5" stroke-width="1.5"/>
   
-    <rect x="20" y="24" width="56" height="56" rx="12" fill="#E1F0E5" stroke="#CFE8D5" stroke-width="1"/>
-    <g transform="translate(34, 38)"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#26A641" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg></g>
-    <text x="90" y="48" class="mono" font-size="16" font-weight="700" fill="#0B1F11">Email</text>
-    <text x="90" y="70" class="mono" font-size="12" font-weight="400" fill="#4E6E58">taha@example.com</text>
-    <rect class="ldot" x="242" y="20" width="10" height="10" rx="2.5" fill="#9BE9A8" style="animation-delay:0.56s"/><rect class="ldot" x="256" y="20" width="10" height="10" rx="2.5" fill="#40C463" style="animation-delay:0.66s"/><rect class="ldot" x="270" y="20" width="10" height="10" rx="2.5" fill="#26A641" style="animation-delay:0.76s"/>
+    <rect x="20" y="24" width="56" height="56" rx="12" fill="#E0ECFA" stroke="#CFE0F5" stroke-width="1"/>
+    <g transform="translate(34, 38)"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#1D6FE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg></g>
+    <text x="90" y="48" class="mono" font-size="16" font-weight="700" fill="#0B1626">Email</text>
+    <text x="90" y="70" class="mono" font-size="12" font-weight="400" fill="#4E6380">taha@example.com</text>
+    <rect class="ldot" x="242" y="20" width="10" height="10" rx="2.5" fill="#9AC4F8" style="animation-delay:0.56s"/><rect class="ldot" x="256" y="20" width="10" height="10" rx="2.5" fill="#4D96F2" style="animation-delay:0.66s"/><rect class="ldot" x="270" y="20" width="10" height="10" rx="2.5" fill="#1D6FE8" style="animation-delay:0.76s"/>
   
 </svg>
